@@ -1,7 +1,7 @@
 title: Popp Chiropractic & Rehab PC
 description: Popp Chiropractic in Casper, Wyoming, offers chiropractic care and education informed by Scott Popp’s Poppkinetics Chiropractic Method.
-url: https://poppchiropractic.client-staging.altustechservices.com
-baseurl: ""
+url: https://poppchiropractic.github.io
+baseurl: /client-poppchiropractic
 timezone: America/Denver
 lang: en-US
 robots: noindex, nofollow
