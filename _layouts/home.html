@@ -3,44 +3,66 @@ layout: default
 ---
 <section class="hero wrap">
   <div class="hero-type">
-    <p class="location">{{ site.data.practice.location }}</p>
+    <p class="location">{{ site.data.practice.city }}, {{ site.data.practice.state }}</p>
     <h1>{{ page.hero_heading | escape }}</h1>
-    <p class="hero-intro">We combine hands-on chiropractic with targeted exercise, so you can feel stronger and move more freely.</p>
-    <p class="hero-intro">Scott Popp, D.C., has helped patients since 1981 — by looking for the cause, not just the symptoms.</p>
-    <div class="actions">{% include booking.html %}<a href="tel:+19135152525" class="button button-outline phone">Call {{ site.data.practice.phone_display }}</a><a class="button" href="{{ '/medicare-abn/' | relative_url }}">Any 65 and Older Medicare Patient — Click Here</a></div>
+    <p class="hero-intro">{{ page.hero_intro | escape }}</p>
+    <p class="hero-intro">{% include practice-history.html %}</p>
+    <div class="actions">{% include booking.html %}<a href="tel:{{ site.data.practice.phone_href }}" class="plain">Call {{ site.data.practice.phone_display }}</a><a class="button" href="{{ '/medicare-abn/' | relative_url }}">Any 65 and Older Medicare Patient — Click Here</a></div>
   </div>
   <figure class="hero-video" id="welcome-video">
     {% include welcome-player.html %}
     <figcaption>{{ page.welcome_description }}</figcaption>
   </figure>
 </section>
-<section class="method-band"><div class="wrap">
-<div><p class="label">Our approach</p><h2>{{ page.method_heading }}</h2></div>
-<div class="statement">{{ content }}<a class="button" href="{{ '/care/method/' | relative_url }}">Learn about our method</a></div>
+<section class="method-band"><div class="wrap spread">
+<div><p class="label">Our approach</p><h2>{{ page.method_title }}</h2></div>
+<div class="statement">{{ content }}<a class="inline-link" href="{{ page.method_url | relative_url }}">Learn about our method <span aria-hidden="true">&rarr;</span></a></div>
 </div></section>
 <section class="wrap directory">
-  <div class="directory-photo"><img loading="lazy" src="{{ '/assets/images/scott-popp.jpg' | relative_url }}" alt="Dr. Scott Popp, chiropractor, in his clinic" /></div>
+  <div class="directory-photo"><img loading="lazy" src="{{ '/assets/images/movement-without-limits.jpg' | relative_url }}" alt="Dr. Scott Popp, chiropractor, in his clinic" width="848" height="477" /></div>
   <div><h2>Find what you need</h2>
   <div class="directory-links">
     <div>
-      <h3>Care</h3>
-      <a href="{{ '/care/services/' | relative_url }}">Services &amp; conditions</a>
-      <a href="{{ '/care/method/' | relative_url }}">Our method</a>
-      <a href="{{ '/care/medicare/' | relative_url }}">Medicare &amp; insurance</a>
-      <a href="{{ '/care/pricing/' | relative_url }}">Pricing</a>
+      <h3>Chiropractic services</h3>
+      <a href="{{ '/care/services/' | relative_url }}">Services &amp; conditions <span aria-hidden="true">&rarr;</span></a>
+      <a href="{{ '/care/method/' | relative_url }}">Our method <span aria-hidden="true">&rarr;</span></a>
+      <a href="{{ '/care/medicare/' | relative_url }}">Medicare &amp; insurance <span aria-hidden="true">&rarr;</span></a>
+      <a href="{{ '/care/pricing/' | relative_url }}">Pricing <span aria-hidden="true">&rarr;</span></a>
     </div>
     <div>
-      <h3>Patients</h3>
-      <a href="{{ '/patients/first-visit/' | relative_url }}">Your first visit</a>
-      <a href="{{ '/patients/directions-contact/' | relative_url }}">Directions &amp; contact</a>
-      <a href="{{ '/patients/new-patient-forms/' | relative_url }}">New patient forms</a>
+      <h3>Knowledge base</h3>
+      <a href="{{ '/knowledge/' | relative_url }}">Browse articles <span aria-hidden="true">&rarr;</span></a>
+      <a href="{{ '/knowledge/who-should-avoid/' | relative_url }}">Who should avoid chiropractic? <span aria-hidden="true">&rarr;</span></a>
+      <a href="{{ '/knowledge/questions/' | relative_url }}">Questions to ask your chiropractor <span aria-hidden="true">&rarr;</span></a>
     </div>
     <div>
-      <h3>About</h3>
-      <a href="{{ '/about/' | relative_url }}">About Dr. Popp</a>
-      <a href="{{ '/about/testimonials/' | relative_url }}">Testimonials</a>
-      <a href="{{ '/about/faq/' | relative_url }}">FAQ</a>
+      <h3>For patients</h3>
+      <a href="{{ '/patients/first-visit/' | relative_url }}">Your first visit <span aria-hidden="true">&rarr;</span></a>
+      <a href="{{ '/patients/directions-contact/' | relative_url }}">Directions &amp; contact <span aria-hidden="true">&rarr;</span></a>
+      <a href="{{ '/patients/new-patient-forms/' | relative_url }}">New patient forms <span aria-hidden="true">&rarr;</span></a>
+    </div>
+    <div>
+      <h3>Wellness resources</h3>
+      <a href="{{ '/wellness/' | relative_url }}">Wellness hub <span aria-hidden="true">&rarr;</span></a>
+      <a href="{{ '/wellness/movement/' | relative_url }}">Movement without limits <span aria-hidden="true">&rarr;</span></a>
+      <a href="{{ '/wellness/recovery/' | relative_url }}">Recovery at home <span aria-hidden="true">&rarr;</span></a>
     </div>
   </div>
+  </div>
+</section>
+{% include home-recent.html %}
+<section class="wrap educational-offerings" aria-labelledby="educational-offerings">
+  <h2 id="educational-offerings">Educational offerings</h2>
+  <p class="section-intro">Scott Popp teaches other practitioners the hands-on approach he has refined over 45 years.</p>
+  <div class="offerings">
+    <div>
+      <h3>Practitioner Training</h3>
+      <p>Hands-on instruction in the Poppkinetics Chiropractic Method, from Dr. Popp himself.</p>
+      <a class="button" href="{{ '/practitioner-training/' | relative_url }}">Learn about practitioner training</a>
+    </div>
+    <div>
+      <h3>Coming soon</h3>
+      <p>Books, courses and continuing education in the Poppkinetics Chiropractic Method.</p>
+    </div>
   </div>
 </section>
