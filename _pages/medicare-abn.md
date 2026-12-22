@@ -2,12 +2,27 @@
 title: Medicare Patients — Advance Beneficiary Notice (ABN)
 seo_title: Medicare Patients — Advance Beneficiary Notice (ABN) | Poppkinetics Chiropractic Method
 permalink: /medicare-abn/
-description: For Medicare patients age 65 and older: why you may be asked to read and sign an Advance Beneficiary Notice of Noncoverage (ABN), form CMS-R-131, and how to download, complete and sign the official CMS form.
+description: Dr. Popp's office does not participate with Medicare. Medicare patients are asked to read and sign an Advance Beneficiary Notice of Noncoverage (ABN), form CMS-R-131, for the non-covered services listed on this page.
 ---
 
 ## Medicare Patients — Advance Beneficiary Notice (ABN)
 
-Medicare may not pay for some chiropractic services. Before those services, Medicare patients are asked to read and sign an Advance Beneficiary Notice of Noncoverage (ABN), form CMS-R-131, so they know they may be responsible for payment.
+Dr. Popp's office does not participate with Medicare.
+
+Because of that, the office is required to notify Medicare patients that the services below are considered non-covered services under Medicare, and to have the patient sign the Advance Beneficiary Notice (ABN) form agreeing that they understand these services are non-covered and that they may be responsible for payment.
+
+### Non-covered services
+
+The non-covered services used in this office for treating Medicare patients are:
+
+1. Exercise therapy — $50 per 10-minute unit
+2. PEMF therapy — $50 per 10-minute unit
+3. Therapeutic activities — $50 per 10-minute unit
+4. Dry needling — $50 per 10-minute unit
+5. New patient exam — $50
+6. Established patient exam — $50
+
+The estimated cost is $50 per 10-minute unit for each of exercise therapy, PEMF therapy, therapeutic activities, and dry needling. The new patient exam is $50, and the established patient exam is $50.
 
 <a class="button" href="https://www.cms.gov/medicare/medicare-general-information/bni/downloads/abn-forms-english-and-spanish-incl-large-print.zip">Download the ABN Form (CMS-R-131)</a>
 
