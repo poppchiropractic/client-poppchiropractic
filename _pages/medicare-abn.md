@@ -24,9 +24,9 @@ The non-covered services used in this office for treating Medicare patients are:
 
 The estimated cost is $50 per 10-minute unit for each of exercise therapy, PEMF therapy, therapeutic activities, and dry needling. The new patient exam is $50, and the established patient exam is $50.
 
-<a class="button" href="https://www.cms.gov/medicare/medicare-general-information/bni/downloads/abn-forms-english-and-spanish-incl-large-print.zip">Download the ABN Form (CMS-R-131)</a>
+<a class="button" href="{{ '/assets/files/abn-form-cms-r-131-english-fillable.pdf' | relative_url }}">Download the ABN Form (CMS-R-131)</a>
 
-The link above goes to the official Centers for Medicare & Medicaid Services (CMS) download for form CMS-R-131. It is a ZIP file containing the fillable ABN form in English and Spanish, including large print. The form is provided unchanged from CMS.
+The link above is the official Centers for Medicare & Medicaid Services (CMS) Advance Beneficiary Notice of Noncoverage (ABN), form CMS-R-131, in English as a fillable PDF, hosted here unchanged from CMS.
 
 ## How to complete the form
 
