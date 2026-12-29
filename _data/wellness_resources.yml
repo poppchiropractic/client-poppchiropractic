@@ -45,6 +45,7 @@
   description: "A compact panel that emits red and near-infrared light."
   links:
       - url: "https://www.emr-tek.com/SCOTT40088"
+      
 - id: "emr-tek-firedragon"
   category: "light"
   title: "EMR-Tek Firedragon"
@@ -52,6 +53,7 @@
   links:
       - url: "https://www.emr-tek.com/SCOTT40088"
 - id: "sperti"
+
   category: "light"
   title: "Sperti UVA and UVB lights"
   description: "Compare the manufacturer’s UVA and UVB lamps and see how their light output differs by model."
