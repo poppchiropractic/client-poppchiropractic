@@ -44,15 +44,13 @@
   title: "EMR-Tek Firewave"
   description: "A compact panel that emits red and near-infrared light."
   links:
-    - url: "https://emr-tek.com/products/firewave"
-
+      - url: "https://www.emr-tek.com/SCOTT40088"
 - id: "emr-tek-firedragon"
   category: "light"
   title: "EMR-Tek Firedragon"
   description: "A larger red and near-infrared panel with six wavelengths."
   links:
-    - url: "https://emr-tek.com/products/firedragon"
-
+      - url: "https://www.emr-tek.com/SCOTT40088"
 - id: "sperti"
   category: "light"
   title: "Sperti UVA and UVB lights"
